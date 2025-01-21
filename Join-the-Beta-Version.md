@@ -1,0 +1,1 @@
+You can test the beta app on iOS via [TestFlight](https://testflight.apple.com/join/zt6DNfj6).
